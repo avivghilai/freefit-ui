@@ -2,6 +2,9 @@
 # Root .gitignore for Freefit Project
 # ============================================
 
+api_response_examples/
+.vscode/
+
 # ============================================
 # Environment & Configuration Files
 # ============================================
